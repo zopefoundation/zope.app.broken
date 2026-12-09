@@ -16,77 +16,8 @@
 # When developing and releasing this package, please follow the documented
 # Zope Toolkit policies as described by this documentation.
 ##############################################################################
-"""Setup for zope.app.broken package
-
-"""
-import os
-
 from setuptools import setup
 
 
-def read(*rnames):
-    with open(os.path.join(os.path.dirname(__file__), *rnames)) as f:
-        return f.read()
-
-
-setup(name='zope.app.broken',
-      version='6.1.dev0',
-      author='Zope Foundation and Contributors',
-      author_email='zope-dev@zope.dev',
-      description='Zope Broken (ZODB) Object Support',
-      long_description=(
-          read('README.rst')
-          + '\n\n' +
-          read('CHANGES.rst')
-      ),
-      keywords="zope3 content provider",
-      classifiers=[
-          'Development Status :: 5 - Production/Stable',
-          'Environment :: Web Environment',
-          'Framework :: Zope :: 3',
-          'Intended Audience :: Developers',
-          'License :: OSI Approved :: Zope Public License',
-          'Natural Language :: English',
-          'Operating System :: OS Independent',
-          'Programming Language :: Python :: 3',
-          'Programming Language :: Python :: 3.11',
-          'Programming Language :: Python :: 3.12',
-          'Programming Language :: Python :: 3.13',
-          'Programming Language :: Python :: 3.14',
-          'Programming Language :: Python :: 3.15',
-          'Programming Language :: Python :: Implementation :: CPython',
-          'Programming Language :: Python :: Implementation :: PyPy',
-          'Programming Language :: Python',
-          'Topic :: Internet :: WWW/HTTP',
-      ],
-      url='http://github.com/zopefoundation/zope.app.broken',
-      license='ZPL-2.1',
-      python_requires='>=3.11',
-      install_requires=[
-          'setuptools',
-          'zope.deferredimport',
-          'zope.interface',
-          'zope.location',
-          'zope.security',
-          'zope.annotation',
-          'zope.processlifetime',
-          'ZODB >= 3.10.0a1',
-      ],
-      extras_require={
-          'test': [
-              'zope.browsermenu',
-              'zope.browserpage',
-              'zope.browserresource',
-              'zope.configuration',
-              'zope.testing',
-              'zope.testrunner >= 6.4',
-          ],
-          'browser': [
-              'zope.browsermenu',
-              'zope.browserpage',
-              'zope.browserresource',
-          ],
-      },
-      include_package_data=True,
-      zip_safe=False,
-      )
+# See pyproject.toml for package metadata
+setup()
